@@ -2,10 +2,10 @@
 print("=======================================")
 print(" Welcome to the Fun Facts Challenge! ")
 print("=======================================")
-print("Answer the following 5 questions to test your knowledge.\n")
+print("Answer the following 7 questions to test your knowledge.\n")
 
 num_correct = 0
-total_questions = 5
+total_questions = 7
 
 answer1 = input("1 What is 12 + 8? ")
 if answer1.strip() == "20":
@@ -37,7 +37,7 @@ if answer4.strip() == "195":
     print("Correct! You nailed it! \n")
     num_correct += 1
 else:
-    print("Incorrect. There are 195 contries.\n")
+    print("Incorrect. There are 195 countries.\n")
 
 answer5 = input("5 What programming language are you using right now? ")
 if answer5.strip().lower() == "python":
@@ -46,35 +46,35 @@ if answer5.strip().lower() == "python":
 else:
     print("Nope, it’s Python!\n")
 
-answer6 = input ("6 Python can replace Excel for handling a large dateset. (True/False)")
+answer6 = input("6 Python can replace Excel for handling a large dataset. (True/False)")
 if answer6.lower().strip() == "true":
     print("Correct! Python is better than Excel for large dataset and automation.\n")
     num_correct +=1
 else:
     print("Incorrect! the answer is True.\n")
 
-answer7= input ("7 What is the name of the Python library commonly used for data analysis? ")
+answer7= input("7 What is the name of the Python library commonly used for data analysis? ")
 if answer7.lower().strip() == "pandas":
-    print("Correct")
+    print("Correct! Pandas is a powerful library for data analysis.\n")
     num_correct +=1
 else:
     print("Incorrect")
 
 # Final Score
-print("=======================================")
+print("\n=======================================")
 print("Quiz Complete!")
 print(f"You got {num_correct} out of {total_questions} correct.")
 percentage = (num_correct / total_questions) * 100
-print(f"Your score: {percentage:.1f}%")
+print("Your score:", int(percentage), "%")
 
 # Friendly message based on performance
 if percentage == 100:
-    print("Perfect score! You're awesome!")
+    print("Perfect score! You're awesome.")
 elif percentage >= 60:
-    print("Great job! You know quite a bit!")
+    print("Great job! You are learning fast.")
 else:
-    print("Don’t worry, keep learning and you’ll get there!")
+    print("Don’t worry, keep learning and you’ll get there next time.")
 
 print("=======================================")
-print("Thanks for playing the Fun Facts Challenge! ✨")
+print("Thanks for playing the Fun Facts Challenge!")
 print("=======================================")
